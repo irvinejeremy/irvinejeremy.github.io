@@ -5,7 +5,7 @@ type: "Invited talk"
 permalink: /talks/2026-06-25-sfsdc-field-day
 venue: "Saskatchewan Forage Seed Development Commission Field Day"
 date: 2026-06-25
-location: "Saskatchewan, Canada"
+location: "Arborfield, SK, Canada"
 ---
 
 Invited field-day talk for red clover seed growers on scouting, sampling, and spray decisions for the lesser clover leaf weevil.
