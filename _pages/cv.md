@@ -10,24 +10,32 @@ redirect_from:
 {% include base_path %}
 
 [**Download PDF Version**]({{ base_path }}/files/irvine-jeremy-cv.pdf){: .btn .btn--primary}
-_Last updated: December 2025_
+_Last updated: December 2026_
 
 Education
 ======
-* PhD student, Department of Plant Sciences, University of Saskatchewan, Saskatoon, SK, Canada (in progress)  
-  * Research focus: chemical ecology and integrated management of insect pests in forage seed systems  
+* PhD candidate, Plant Sciences, University of Saskatchewan, Saskatoon, SK, Canada — *2025–Present*  
+  * Thesis: Development of an integrated pest management program for *Hypera nigrirostris* (Coleoptera: Curculionidae) in red clover seed production
+  * Passed candidacy exam, July 2026
   * Vanier Canada Graduate Scholar
-* MSc in Plant Sciences, University of Saskatchewan, Saskatoon, SK, Canada (subsequently transferred to PhD)  
+  * Teaching Preparation Certificate (*2026–Present*); Graduate Professional Skills Certificate (*2025*)
+* International Chemical Ecology Course, Max Planck Institute for Chemical Ecology, Jena, Germany — *2025*
+* MSc in Plant Sciences, University of Saskatchewan, Saskatoon, SK, Canada — *2023–2025* (transferred to PhD before completion)  
   * Thesis focus: economic thresholds, spatial distribution, and sequential sampling plans for *Hypera nigrirostris* in red clover seed production  
   * Field- and lab-based applied entomology research in northern agricultural systems
-* B.Sc. in Agriculture, University of Saskatchewan, 2023
-  * Thesis focus: Aster leafhopper ecology and Aster yellows epidemiology
-  * Dean's Honour Roll (all years)
+* B.Sc. in Agriculture (Agronomy), University of Saskatchewan — *2020–2023*
+  * Thesis focus: effects of phytoplasma infection on aster leafhopper settling behaviour and development
+  * Great Distinction; Dean's Honour Roll 2020–2023
+* Automotive Service Technician, Saskatchewan Polytechnic, Saskatoon, SK — *2015–2016*
+  * Dean's Honour Roll
 
 Work Experience
 ======
+* **Visiting Researcher**, Murdoch University, Perth, Australia  
+  *February–May 2026*  
+
 * **Research Assistant**, Prager Lab, University of Saskatchewan  
-  *2021–2023, 2026–Present*  
+  *2021–2023, 2025–Present*  
   * Conducted field surveys in agroecosystems and native grasslands.  
   * Identified insect specimens to the lowest taxonomic rank possible.  
   * Performed Good Laboratory Practices (GLP) and Good Microbiological Techniques (GMT).  
@@ -80,6 +88,9 @@ Publications
   <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
+
+### Manuscripts submitted
+* Irvine, J. R., Prager, S. M. Spatial distribution, sequential sampling, and sweep net evaluation of the lesser clover leaf weevil, *Hypera nigrirostris* (Coleoptera: Curculionidae), in red clover seed production. *Pest Management Science*.
   
 Talks
 ======
@@ -93,12 +104,18 @@ Teaching
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
   
+### Invited panels
+* Panel speaker, *Understanding Peer Review: From Participation to Practice* — *2026*
+* Panel speaker, Graduate Program Information Session — *2025*
+* Panel speaker, Student Undergraduate Research Experience — *2024*
+
 Service and leadership
 ======
 ### Academic Service
-* Council Member, Saskatchewan Post-Secondary Council Student Council — *2025–Present*  
-* Voting Member, CGPS Graduate Faculty Council — *2025–Present*  
-* Member, Graduate & Postdoctoral Council (GPC) — *2025–Present*  
+* Chair, Organizing Committee, 42nd Plant Science Graduate Student Symposium — *2026–2027*  
+* Council Member, Saskatchewan Post-Secondary Council Student Council — *2025–2026*  
+* Voting Member, CGPS Graduate Faculty Council — *2025–2026*  
+* Member, Graduate & Postdoctoral Council (GPC) — *2025–2026*  
 * Member, Occupational Health and Safety Committee, University of Saskatchewan — *2024–Present*  
 * Departmental Steward, PSAC Local 40004 — *2024–Present*  
 * President, Plant Sciences Graduate Students’ Association — *2024–2025*  
@@ -112,12 +129,14 @@ Service and leadership
 * Associate Editor, University of Saskatchewan Undergraduate Research Journal — *2022–2023*  
 
 ### Professional Service
-* President, Entomological Society of Saskatchewan — *2025–Present*  
-* Member-at-Large, Committee on Diversity, Equity & Inclusion, Entomological Society of America — *2025–Present*  
+* Member, EDI Committee, Canadian Society of Zoologists — *2026–2028*  
+* Member-at-Large, Entomology for All Committee, Entomological Society of America — *2025–2028*  
 * Member, Student and Early Professional Affairs Committee, Entomological Society of Canada — *2025–Present*  
-* Member, Youth & Amateur Encouragement Committee, Entomological Society of Saskatchewan — *2025–Present*  
-* Member, Scholarship Committee, Entomological Society of Saskatchewan — *2025–Present*  
 * Member, Species-at-Risk Committee, Entomological Society of Saskatchewan — *2024–Present*  
+* President, Entomological Society of Saskatchewan — *2025–2026*  
+* Member, Youth & Amateur Encouragement Committee, Entomological Society of Saskatchewan — *2024–2026*  
+* Member, Scholarship Committee, Entomological Society of Saskatchewan — *2025–2026*  
+* Co-Organizer, Building Inclusive Environments in Global Entomology — *2026*  
 * Vice President, Entomological Society of Saskatchewan — *2024–2025*  
 * Member, Scholarship and Award Committee, Canadian Society of Agronomy — *2025–2025*  
 * Member, Scientific Organizing Committee, CSA–CSHS Joint Meeting — *2024–2025*  
@@ -126,16 +145,18 @@ Service and leadership
 * External Director, Science FUNdamentals — *2022–2023*  
 
 ### Outreach and Extension
+* Programming Facilitator, Indigenous Farm & Food Festival, ē kanātahk askiy project — *2026*  
+* Presenter, Indigenous Youth Gathering, Saskatoon — *2026*  
 * Programming Provider, Montgomery School (Saskatoon) — *2025*  
 * Programming Provider, CanoLAB SK (Canola Council of Canada) — *2025*  
 * Programming Provider, Nawigizigweyas Education Centre — *2023–2025*  
 * Programming Provider, Skype a Scientist — *2023–2025*  
 * Facilitator, Gardenscape (Entomological Society of Saskatchewan) — *2023–2025*  
-* Facilitator, Ag in Motion (University of Saskatchewan) — *2023–2025*  
+* Facilitator, Ag in Motion (University of Saskatchewan) — *2023–2026*  
 * Programming Facilitator, Agriculture in the Classroom — *2022–2025*  
 
 ### Volunteer Activities and Community Engagement
-* General Volunteer, Native Plant Society of Saskatchewan — *2022–2025*  
+* General Volunteer, Native Plant Society of Saskatchewan — *2022–2026*  
 * Registration Volunteer, Entomological Society of Canada AGM — *2025*  
 * General Volunteer, Ag in Motion, University of Saskatchewan — *2025*  
 * General Volunteer, USask Open House — *2024–2025*  
@@ -145,17 +166,43 @@ Service and leadership
 * General Volunteer, Saskatchewan Invasive Species Council — *2022*  
 * Food Centre Volunteer, University of Saskatchewan Students’ Union — *2022*  
 
+In the Media
+======
+* Bridging Relations Podcast, *Bridge to Land Water Sky* — June 2026
+* "Graduate Voices: From Farm Fields to Research Fields – Jeremy Irvine's Journey," Graduate Students' Association — October 2025
+* "World Wide Web," *Shaunavon Standard* — September 2025 ([link](https://paherald.sk.ca/world-wide-web-why-southern-saskatchewan-saw-more-spiders-this-year/))
+* "Trap-based approach targets lesser clover leaf weevil," RealAgriculture video — July 2025 ([link](https://www.youtube.com/watch?v=JthFblliFvI))
+* *What Bugs You?* six-part radio series, 92.9 The Bull — May–June 2025 ([link](https://thebull.ca/what-bugs-you))
+* "Three USask students recognized nationally with Vanier scholarships," University of Saskatchewan — July 2025 ([link](https://tinyurl.com/c545nzym))
+* "USask MSc student awarded Saskatchewan Lieutenant Governor Indigenous Scholarship," University of Saskatchewan — May 2024 ([link](https://tinyurl.com/49d8rsym))
+* *Pests & Predators*, Ep. 28: Research Roundup: Lesser Clover Leaf Weevil, Field Heroes — May 2024 ([link](https://youtu.be/6Bxzg0fXXdQ))
+* "Young Researchers in the Spotlight," *Forage Seed News* 30(2) — Fall 2023
+* "USask graduate student receives nationally funded scholarships to support agricultural research," College of Agriculture and Bioresources — September 2023 ([link](https://tinyurl.com/4mrk35s2))
+* "Developing Economic Thresholds for Lesser Clover Leaf Weevil," Prairie Pest Monitoring Network — July 2023 ([link](https://tinyurl.com/7z3r9hdh))
+* "Entomology, Exploration, and Embracing Setbacks: Jeremy Irvine on undergraduate research," USask Office of the Vice-President Research — September 2022 ([link](https://tinyurl.com/yjwb3sp7))
+
+Peer Review
+======
+Reviewer for 8 manuscripts: *Canadian Journal of Plant Science* (2), *Journal of Economic Entomology* (2), *Journal of Integrated Pest Management* (2), *Entomologia Experimentalis et Applicata* (1), *Journal of Insect Science* (1), *University of Saskatchewan Undergraduate Research Journal* (1)
+
 Awards and Honours
 ======
-*Offered more than **$550,000** in competitive scholarships, awards, and research funding.*
+*Offered more than **$575,000** in competitive scholarships, awards, and research funding.*
+
+**2026**
+* SIGA General Scholarship  
+* Sprott Indigenous Graduate Achievement Award  
+* Robert Ernest Guy Memorial Scholarship  
+* USask Student Travel Award  
+* Education Enhancement Grant  
+* Native Plant Society of Saskatchewan – Volunteer of the Year  
 
 **2025**
-* Vanier Canada Graduate Scholarship  
-* Department of Plant Science 75th Anniversary Recruitment Scholarship  
-* Saskatchewan Innovation & Opportunity Scholarship  
+* Vanier Canada Graduate Scholarship (2025–2028)  
+* Department of Plant Science 75th Anniversary Recruitment Scholarship (2025–2028)  
+* Saskatchewan Innovation & Opportunity Scholarship (2025–2028)  
 * Canada Graduate Scholarship (CGS-D) — *declined*  
 * Indigenous Graduate Leadership Scholarship — *declined*  
-* Robert Ernest Guy Memorial Scholarship
 * Justice Favel Outstanding Leadership Award in Community Involvement  
 * Plant Science Indigenous Student Award  
 * Mitacs Globalink Research Award  
@@ -169,7 +216,7 @@ Awards and Honours
 
 **2024**
 * Entomological Activities Award  
-* BASF Canada Student Award  
+* BASF Canada Indigenous Student Award  
 * USask Student Travel Award  
 * Gopalan Selvaraj Innovation Scholarship in Plant Sciences  
 * Norman and Kathleen Lean Postgraduate Scholarship in Agriculture  
@@ -212,6 +259,10 @@ Awards and Honours
 
 Courses and Certifications
 ======
+* Professional Agrologist (PAg), Saskatchewan Institute of Agrologists — *2026*  
+* Advancing Re(al)conciliation – First Nations University of Canada — *2026*  
+* 4 Seasons of Reconciliation – University of Saskatchewan — *2026*  
+* Drone Pilot Certificate: Basic Operations – Transport Canada — *2026*  
 * International Chemical Ecology Course – Max Planck Institute for Chemical Ecology — *2025*  
 * USask Data Governance — *2025*  
 * Cascade Training and User Guide (USask) — *2025*  
@@ -234,20 +285,21 @@ Courses and Certifications
 
 Memberships and Associations
 ======
+* International Legume Society — *2026–Present*  
 * International Society of Chemical Ecology — *2025–Present*  
-* Canadian Society of Zoology — *2024–Present*  
 * Ecological Society of America — *2024–Present*  
 * Royal Entomological Society — *2024–Present*  
-* American Indian Science and Engineering Society — *2024–Present*  
 * Plant Science Graduate Students’ Association — *2023–Present*  
-* Canadian Society of Soil Science — *2022–Present*  
-* Canadian Society of Horticultural Sciences — *2022–Present*  
 * Native Plant Society of Saskatchewan — *2022–Present*  
 * Canadian Society of Agronomy — *2022–Present*  
 * Entomological Society of Canada — *2021–Present*  
 * Entomological Society of America — *2021–Present*  
 * Entomological Society of Saskatchewan — *2021–Present*  
 * Saskatchewan Institute of Agrologists — *2021–Present*  
+* Canadian Society of Zoology — *2024–2026*  
+* American Indian Science and Engineering Society — *2024–2026*  
+* Canadian Society of Soil Science — *2022–2026*  
+* Canadian Society of Horticultural Sciences — *2022–2026*  
 * Saskatchewan Invasive Species Council — *2022–2024*  
 * Saskatchewan Indigenous Mentorship Network (SK-IMN) — *2022–2024*  
 * Agricultural Students’ Association — *2021–2023*  

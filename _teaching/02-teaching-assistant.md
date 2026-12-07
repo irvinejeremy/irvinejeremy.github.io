@@ -24,17 +24,17 @@ I have been a teaching assistant for seven undergraduate courses ranging from fi
 - Guided students in field data collection and observational techniques  
 - Supported development of applied scouting and decision-making skills  
 
-### PLSC 340 – Weed Science (2024–2025)
+### PLSC 340 – Weed Science (2024–2026)
 - Graded lab and field assignments  
 - Facilitated weed ID and herbicide mode-of-action exercises  
 - Assisted with exam invigilation  
 
-### PLSC 260 – Principles of Plant Protection (2024–2025)
+### PLSC 260 – Principles of Plant Protection (2024–2027)
 - Led weekly laboratory sessions  
 - Delivered 30-minute pre-lab lectures  
 - Graded assignments and supported student learning in plant protection  
 
-### PLSC 222 – Introduction to Field Crops (2024–2025)
+### PLSC 222 – Introduction to Field Crops (2024–2026)
 - Graded assignments and provided feedback  
 - Facilitated student discussions  
 - Supported application of crop management concepts  

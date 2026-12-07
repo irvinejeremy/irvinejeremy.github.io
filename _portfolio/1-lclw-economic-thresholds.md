@@ -13,4 +13,6 @@ Using multi-year field trials, I measure:
 - seed production responses  
 - cost-effective insecticide timing  
 
+A companion study describes the spatial distribution of larvae in red clover seed fields, tests the detection limits of sweep-net sampling, and builds a sequential sampling plan so growers can reach a spray / no-spray decision with fewer sweeps.
+
 The goal is to provide growers with **quantitative, defensible thresholds** to guide management decisions and reduce unnecessary insecticide use.

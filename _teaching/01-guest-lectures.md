@@ -11,7 +11,7 @@ permalink: /teaching/guest-lectures/
 I have been invited to give guest lectures across several undergraduate and graduate courses in the Department of Plant Sciences. These lectures cover applied entomology, greenhouse pest management, precision agriculture, and chemical ecology, allowing me to engage students across disciplines and year levels. My guest lectures emphasize clear communication, applied examples, and interactive discussion to connect course concepts with real-world agricultural challenges.
 
 ## Courses
-### PLSC 450 – Applied Entomology (2024–2025)
+### PLSC 450 – Applied Entomology (2024–2026)
 **Course:** PLSC 450 – Applied Entomology  
 - *Applied Entomology in Action: IPM and Tools for Growers* (2024)  
 - *Applied Economic Thresholds* (2025)  
@@ -21,7 +21,7 @@ I have been invited to give guest lectures across several undergraduate and grad
 - Prepared and delivered a 45-minute lecture to ~90 students  
 - Facilitated discussion and Q&A on integrating pest management with precision agriculture tools  
 
-### PLSC 220 – Fundamentals of Horticulture (2025)
+### PLSC 220 – Fundamentals of Horticulture (2025–2026)
 **Lecture:** *Pests in Greenhouse Horticulture: Understanding, Identifying, and Managing a Controlled Ecosystem*  
 - Delivered a 45-minute lecture to ~50 students  
 - Used applied greenhouse examples and facilitated discussion  

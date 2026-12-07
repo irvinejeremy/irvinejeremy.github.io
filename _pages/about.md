@@ -8,7 +8,7 @@ redirect_from:
 
 ---
 
-I am a Vanier Scholar and PhD student in the Department of Plant Sciences at the University of Saskatchewan. My research focuses on the chemical ecology and integrated management of insect pests in forage seed systems, especially in northern agricultural regions.
+I am a Vanier Scholar, PhD candidate in the Department of Plant Sciences at the University of Saskatchewan, and a Professional Agrologist (PAg) with the Saskatchewan Institute of Agrologists. My research focuses on the chemical ecology and integrated management of insect pests in forage seed systems, especially in northern agricultural regions.
 
 My work integrates field biology, chemical ecology, and applied entomology to support sustainable crop protection. I collaborate closely with growers, agronomists, and research partners to connect scientific discovery with real-world agricultural decision-making.
 
