@@ -41,3 +41,34 @@
     "vendor/font-awesome/solid",
     "vendor/font-awesome/brands"
 ;
+
+/* ==========================================================================
+   Site-specific layout adjustments
+   ========================================================================== */
+
+/* Use more of wide screens (template default is 1280px) */
+@include breakpoint($x-large) {
+  #main {
+    max-width: 1400px;
+  }
+}
+
+/* Reduce the empty column to the right of page content (template default is 2/12) */
+.page {
+  @include breakpoint($large) {
+    @include suffix(1 of 12);
+  }
+}
+
+/* Sidebar scrolls with the page instead of being fixed, so the footer can't
+   cover it. Its `top` is set in _includes/scripts.html so a tall sidebar
+   scrolls until its last link is visible, then stays put. */
+@media screen and (min-width: $sidebar-screen-min-width) {
+  .sidebar {
+    position: sticky;
+    top: 3em;
+    height: auto;
+    overflow: visible;
+    padding-top: 0;
+  }
+}

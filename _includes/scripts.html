@@ -1,3 +1,19 @@
 <script type="module" src="{{ base_path }}/assets/js/main.min.js"></script>
 
 {% include analytics.html %}
+
+<script>
+  /* Keep a tall sidebar fully reachable: pin it near the top when it fits in
+     the window, otherwise let it scroll until its bottom edge is visible. */
+  (function () {
+    var sidebar = document.querySelector('.sidebar');
+    if (!sidebar) return;
+    function fit() {
+      var room = window.innerHeight - sidebar.offsetHeight - 16;
+      sidebar.style.top = Math.min(48, room) + 'px';
+    }
+    fit();
+    window.addEventListener('resize', fit);
+    window.addEventListener('load', fit);
+  })();
+</script>
