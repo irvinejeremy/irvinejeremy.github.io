@@ -53,14 +53,17 @@ author_profile: true
 <script src="{{ base_path }}/talkmap/org-locations.js"></script>
 <script>
   (function () {
-    var attribution = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>';
+    var esri = 'https://server.arcgisonline.com/ArcGIS/rest/services/';
     var tiles = {
-      light: L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
-        attribution: attribution, subdomains: 'abcd', maxZoom: 19
+      light: L.tileLayer(esri + 'World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
+        attribution: 'Tiles &copy; Esri', maxZoom: 18
       }),
-      dark: L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
-        attribution: attribution, subdomains: 'abcd', maxZoom: 19
-      })
+      dark: L.layerGroup([
+        L.tileLayer(esri + 'Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
+          attribution: 'Tiles &copy; Esri', maxZoom: 16
+        }),
+        L.tileLayer(esri + 'Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}', { maxZoom: 16 })
+      ])
     };
 
     function currentTheme() {
