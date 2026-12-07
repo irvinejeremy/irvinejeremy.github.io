@@ -9,6 +9,7 @@
     var sidebar = document.querySelector('.sidebar');
     if (!sidebar) return;
     function fit() {
+      if (getComputedStyle(sidebar).position !== 'sticky') { sidebar.style.top = ''; return; }
       var room = window.innerHeight - sidebar.offsetHeight - 16;
       sidebar.style.top = Math.min(48, room) + 'px';
     }
