@@ -8,4 +8,4 @@ date: 2024-07-18
 location: "Langham, SK, Canada"
 ---
 
-Extension talk delivered as part of Ag in Motion&apos;s Speaker Series, highlighting practical IPM tools for growers.
+Invited talk delivered as part of Ag in Motion&apos;s Speaker Series, highlighting practical IPM tools for growers.

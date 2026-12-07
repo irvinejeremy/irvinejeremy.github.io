@@ -8,4 +8,4 @@ date: 2024-07-17
 location: "Carrot River, SK, Canada"
 ---
 
-Extension talk delivered at the Carrot River Organic Field Day focusing on IPM strategies for red clover pests in organic systems.
+Invited talk delivered at the Carrot River Organic Field Day focusing on IPM strategies for red clover pests in organic systems.
