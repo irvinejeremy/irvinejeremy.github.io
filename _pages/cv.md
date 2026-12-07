@@ -12,6 +12,8 @@ redirect_from:
 [**Download PDF Version**]({{ base_path }}/files/irvine-jeremy-cv.pdf){: .btn .btn--primary}
 _Last updated: December 2026_
 
+**Jump to:** [Education](#education) · [Experience](#work-experience) · [Skills](#skills) · [Publications](#publications) · [Talks](#talks) · [Teaching](#teaching) · [Service](#service-and-leadership) · [Media](#in-the-media) · [Peer review](#peer-review) · [Awards](#awards-and-honours) · [Certifications](#courses-and-certifications) · [Memberships](#memberships-and-associations)
+
 Education
 ======
 * PhD candidate, Plant Sciences, University of Saskatchewan, Saskatoon, SK, Canada — *2025–Present*  

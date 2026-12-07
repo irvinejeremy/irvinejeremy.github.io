@@ -60,7 +60,7 @@
   {% else %}
     <meta name="twitter:card" content="summary">
     {% if site.og_image %}
-      <meta name="twitter:image" content="{{ site.og_image | prepend: "/images/" | prepend: base_path }}">
+      <meta name="twitter:image" content="{{ site.og_image | prepend: "/images/" | prepend: site.url }}">
     {% endif %}
   {% endif %}
 
@@ -123,6 +123,10 @@
   <meta property="og:description" name="description" content="{{ seo_description }}">
 {% elsif site.og_description %}
   <meta property="og:description" name="description" content="{{ site.og_description }}">
+{% endif %}
+{% if site.og_image %}
+  <meta property="og:image" content="{{ site.og_image | prepend: "/images/" | prepend: site.url }}">
+  <meta property="og:image:alt" content="Photo of {{ site.author.name }}">
 {% endif %}
 {% if seo_url %}
   <meta property="og:url" content="{{ page.url | prepend: seo_url | replace: "/index.html", "/" }}">

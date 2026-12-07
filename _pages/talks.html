@@ -11,6 +11,49 @@ author_profile: true
 
 {% endif %}
 
-{% for post in site.talks reversed %}
-  {% include archive-single-talk.html %}
+{% comment %}
+  Talks are grouped by their `type` field. Each group lists the `type`
+  values it collects; a talk whose type matches no group appears under
+  "Other presentations" at the end.
+{% endcomment %}
+{% assign talks_sorted = site.talks | sort: "date" | reverse %}
+{% assign groups = "Invited talks|Invited talk;Conference talks and seminars|Conference talk,Seminar;Extension talks|Extension talk;Posters|Poster" | split: ";" %}
+{% assign known_types = "Invited talk,Conference talk,Seminar,Extension talk,Poster" | split: "," %}
+
+<p>
+{% for group in groups %}
+  {% assign parts = group | split: "|" %}
+  <a href="#{{ parts[0] | slugify }}">{{ parts[0] }}</a>{% unless forloop.last %} · {% endunless %}
 {% endfor %}
+</p>
+
+{% for group in groups %}
+  {% assign parts = group | split: "|" %}
+  {% assign heading = parts[0] %}
+  {% assign types = parts[1] | split: "," %}
+  {% assign group_talks = "" | split: "" %}
+  {% for post in talks_sorted %}
+    {% if types contains post.type %}
+      {% assign group_talks = group_talks | push: post %}
+    {% endif %}
+  {% endfor %}
+  {% if group_talks.size > 0 %}
+    <h2 id="{{ heading | slugify }}">{{ heading }} ({{ group_talks.size }})</h2>
+    {% for post in group_talks %}
+      {% include archive-single-talk.html %}
+    {% endfor %}
+  {% endif %}
+{% endfor %}
+
+{% assign other_talks = "" | split: "" %}
+{% for post in talks_sorted %}
+  {% unless known_types contains post.type %}
+    {% assign other_talks = other_talks | push: post %}
+  {% endunless %}
+{% endfor %}
+{% if other_talks.size > 0 %}
+  <h2 id="other-presentations">Other presentations ({{ other_talks.size }})</h2>
+  {% for post in other_talks %}
+    {% include archive-single-talk.html %}
+  {% endfor %}
+{% endif %}
