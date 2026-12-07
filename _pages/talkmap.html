@@ -82,11 +82,11 @@ author_profile: true
       map.setView([40, -40], 2);
     }
 
-    // Scroll-wheel zoom only after the visitor clicks the map, so the page still scrolls normally
+    /* Scroll-wheel zoom only after the visitor clicks the map, so the page still scrolls normally */
     map.on('click', function () { map.scrollWheelZoom.enable(); });
     map.on('mouseout', function () { map.scrollWheelZoom.disable(); });
 
-    // Swap map style when the site's light/dark toggle changes
+    /* Swap map style when the site's light/dark toggle changes */
     new MutationObserver(function () {
       var next = tiles[currentTheme()];
       if (next !== active) {
