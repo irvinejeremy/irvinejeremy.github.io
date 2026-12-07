@@ -8,9 +8,11 @@ redirect_from:
 
 ---
 
-I am a Vanier Scholar, PhD candidate in the Department of Plant Sciences at the University of Saskatchewan, and a Professional Agrologist (PAg) with the Saskatchewan Institute of Agrologists. My research focuses on the chemical ecology and integrated management of insect pests in forage seed systems, especially in northern agricultural regions.
+I'm an entomologist who also farms. I'm a Professional Agrologist (PAg) with the Saskatchewan Institute of Agrologists, and I co-manage my family's mid-size grain farm, where we grow wheat, barley, oats, canola, and peas. Before graduate school I trained as a machinist and automotive service technician, and spent three years machining agricultural machinery components at Bourgault Industries.
 
-My work integrates field biology, chemical ecology, and applied entomology to support sustainable crop protection. I collaborate closely with growers, agronomists, and research partners to connect scientific discovery with real-world agricultural decision-making.
+I'm a Vanier Scholar and PhD candidate in the Department of Plant Sciences at the University of Saskatchewan, finishing in early 2028. My research centres on the lesser clover leaf weevil (*Hypera nigrirostris*) in red clover seed production. I combine on-farm trials, sampling plan development, and chemical ecology (GC-EAD, GC-MS, and olfactometer bioassays) to build management tools that growers can put to use in their own fields.
+
+I'm interested in postdoctoral and research positions in applied entomology, integrated pest management, and chemical ecology, starting in 2028.
 
 ### Research interests  
 - Economic thresholds & sampling plans for insect pests in red clover seed production  
